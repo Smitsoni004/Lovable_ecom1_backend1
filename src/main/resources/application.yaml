@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/ecommerce?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    # Generate a 32+ char random secret and keep it safe (example only)
+    secret: "change-this-secret-to-a-long-random-string-1234567890!@#$"
+    expiration-ms: 86400000
+
+# Swagger UI at /swagger-ui.html
